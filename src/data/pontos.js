@@ -138,7 +138,7 @@ export const PONTOS = [
     nome: 'Ponto 8',
     posicaoMapa: { top: '10%', left: '68%' },
     fotoChuva: 'ponto-08-chuva.webp',
-    fotoSeca: 'pon-to-08-seca.webp',
+    fotoSeca: 'ponto-08-seca.webp',
     dataChuva: '2026-05-10',
     dataSeca: '2026-10-02',
     rotacao: 0,

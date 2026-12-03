@@ -84,7 +84,10 @@ export default function VisualizacaoPonto({
         const outra = await carregarFoto(urlOutra);
         if (!cancelado) setFotos((f) => (f.pontoId === ponto.id ? { ...f, [outro]: outra } : f));
       } catch (e) {
-        if (!cancelado) setCarga({ chave, progresso: 0, erro: navigator.onLine === false ? 'offline' : 'falha' });
+        if (!cancelado) {
+          setCarga({ chave, progresso: 0, erro: navigator.onLine === false ? 'offline' : 'falha' });
+          setEmTransicao(false); // sem isto, as setas travam depois de uma falha
+        }
         console.error('Erro ao carregar foto:', e);
       }
     })();
